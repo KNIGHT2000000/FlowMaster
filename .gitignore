@@ -1,0 +1,78 @@
+# Backend - Maven/Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.vscode/
+backend/*.class
+backend/*.jar
+backend/*.log
+
+# Frontend - Node.js/npm/Vite
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+dist/
+build/
+
+# Temporary files
+.tmp/
+temp/
+*.temp
+
+# IDE cache
+.classpath
+.project
+.settings/
+.gradle/
+
+# Node/npm
+npm-debug.log
+yarn-error.log
+.node_modules/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
